@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int x;
+    long long n;
+    long long mod =  10000;
+    
+    cin >> x >> n;
+    
+    long long res = 1;
+    
+    while (n > 0){
+        if (n % 2 == 1)  res = (res * x) % mod ;
+        
+        x = x * x % mod ;
+        n = n / 2;
+    }    
+    
+    cout << res;
+
+    return 0;
+}
